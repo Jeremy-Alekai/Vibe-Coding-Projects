@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #0F0F0F;
+    color: white;
+  }
+}
+
+@layer components {
+  .sidebar-item {
+    @apply flex items-center gap-4 px-4 py-2 hover:bg-youtube-gray rounded-lg cursor-pointer transition-colors;
+  }
+  
+  .video-card {
+    @apply bg-youtube-gray rounded-lg overflow-hidden hover:scale-105 transition-transform duration-200 cursor-pointer;
+  }
+  
+  .btn-primary {
+    @apply bg-youtube-red text-white px-4 py-2 rounded-full hover:bg-red-700 transition-colors;
+  }
+  
+  .btn-secondary {
+    @apply bg-youtube-gray text-white px-4 py-2 rounded-full hover:bg-gray-600 transition-colors;
+  }
+}
